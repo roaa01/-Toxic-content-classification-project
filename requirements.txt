@@ -1,0 +1,9 @@
+torch 
+transformers 
+torchvision
+streamlit
+pillow
+torchaudio
+peft
+accelerate
+evaluate
